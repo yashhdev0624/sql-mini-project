@@ -1,4 +1,4 @@
-# 🗄️ SQL Mini Projects | Day 4
+# 🗄️ SQL Mini Projects | Day 5
 
 ## 📌 About the Repository
 
@@ -44,7 +44,8 @@ These projects focus on exploring SQL fundamentals, database concepts, and query
 - Day 1: HTML
 - Day 2: CSS
 - Day 3: Bootstrap
-- Day 4: JavaScript & SQL
+- Day 4: JavaScript
+- Day 5: SQL & Database Fundamentals
 
 ## 🙏 Acknowledgements
 
