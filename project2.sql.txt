@@ -1,0 +1,46 @@
+// 1ST TABLE //
+CREATE TABLE department(
+    DEP_ID INT PRIMARY KEY,
+    DEP_NAME VARCHAR(10)
+);
+
+
+//2ND TABLE //
+
+CREATE TABLE employee(
+    EM_ID INT,
+    EMP_NAME VARCHAR(10),
+    DEP_ID INT PRIMARY KEY
+);
+
+
+INSERT INTO department VALUES
+(5, 'AI&DS'),
+(6, 'IT'),
+(7, 'CS'),
+(8, 'E&TC');
+
+INSERT INTO employee
+VALUES
+(1,'YASH', 5),
+(2,'RUSHI',6),
+(3,'PARTH',7),
+(4,'ATHU',8);
+
+
+
+
+-- INNER JOIN
+SELECT * FROM employee
+INNER JOIN department
+ON employee.DEP_ID = department.DEP_ID;
+
+-- LEFT JOIN
+SELECT * FROM employee
+LEFT JOIN department
+ON employee.DEP_ID = department.DEP_ID;
+
+-- RIGHT JOIN
+SELECT * FROM employee
+RIGHT JOIN department
+ON employee.DEP_ID = department.DEP_ID;
